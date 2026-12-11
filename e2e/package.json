@@ -1,0 +1,13 @@
+{
+  "name": "vibe-e2e",
+  "private": true,
+  "type": "module",
+  "description": "End-to-end checks. Run against a running server with seeded demo data.",
+  "scripts": {
+    "smoke": "node smoke.mjs",
+    "browser": "node browser.mjs screenshots"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^24.0.0"
+  }
+}
